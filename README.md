@@ -4,7 +4,7 @@
 
 Trained at [Lexicon](https://www.lexicon.se/) (Systems developer .NET and AI, 2026) with two years of MSc Engineering in Media Technology at [KTH](https://www.kth.se/). Before code: 20+ years in hospitality and an international career as a DJ, music producer and radio host, so I care about how people actually use things. Interested in streaming, music distribution, audio, media, AI and digital platforms, and in terminal-centred, cross-platform Linux workflows.
 
-**[Portfolio & CV](https://xavidiaz.com/dev/)** · **[xavidiaz.com](https://xavidiaz.com/)** · **[Music (xavidiaz.music)](https://xavidiaz.music/)** · **[Homelab status](https://status.xavidiaz.com/)** · **[me@xavidiaz.com](mailto:me@xavidiaz.com)**
+**[Portfolio & CV](https://xavidiaz.com/dev/)** · **[LinkedIn](https://www.linkedin.com/in/djxavidiaz/)** · **[xavidiaz.com](https://xavidiaz.com/)** · **[Music (xavidiaz.music)](https://xavidiaz.music/)** · **[Homelab status](https://status.xavidiaz.com/)** · **[me@xavidiaz.com](mailto:me@xavidiaz.com)**
 
 ---
 
